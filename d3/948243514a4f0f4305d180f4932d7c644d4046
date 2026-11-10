@@ -1,0 +1,19 @@
+apps/studio/scripts/dispatch.js
+  s_1ccdf392ec8975::t_9ac3097936ba83 44-45,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d3948243514a4f0f4305d180f4932d7c644d4046",
+  "prompts": {},
+  "sessions": {
+    "s_1ccdf392ec8975": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "86923e69-1d4b-429e-aa59-b82497f3b997",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
