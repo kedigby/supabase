@@ -1,0 +1,48 @@
+leaderboard/initialise.sql
+  s_fe65fe3e2e4375::t_90546293315466 185-186
+  s_fe65fe3e2e4375::t_14443988e466f5 1-127,130-131,135-160,170-171,173-184,187-189
+  s_fe65fe3e2e4375::t_6312eebe08ea76 128-129,132-134
+  s_fe65fe3e2e4375::t_a1a196a737d0eb 161-169,172
+docker/docker-compose.yml
+  s_fe65fe3e2e4375::t_92d5539d6b2698 454
+  s_fe65fe3e2e4375::t_29f00ba6a3a4cc 152
+  s_6bb5ab12af4ca3::t_3b411a872ecb13 585-600,604
+  s_fe65fe3e2e4375::t_1950af40d26792 367
+  s_fe65fe3e2e4375::t_752216c0d05302 318
+leaderboard/plan.md
+  s_fe65fe3e2e4375::t_569f8850be8218 1,3,7,9,12-34,37,39,41,43-47,49,51,53,55-56,58,60-63,65,67,71-75
+  s_1ccdf392ec8975::t_eab51da9a03cf7 35-36,38,40,42,48,52,54
+  s_1ccdf392ec8975::t_7b530e2b392e1d 2,4-6,8,10-11,50,57,59,64,66,68-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8a83d4504a2a89369a389acf8581ec7fa3896900",
+  "prompts": {},
+  "sessions": {
+    "s_1ccdf392ec8975": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "86923e69-1d4b-429e-aa59-b82497f3b997",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_6bb5ab12af4ca3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "832a6ffd-5684-4eeb-999d-0e23eb8af799",
+        "model": "unknown"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_fe65fe3e2e4375": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "30486fa1-46bc-4c3f-9e1f-11439f4eee92",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
