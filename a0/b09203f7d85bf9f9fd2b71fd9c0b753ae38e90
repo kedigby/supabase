@@ -1,0 +1,72 @@
+leaderboard/plan.md
+  s_fe65fe3e2e4375::t_569f8850be8218 1,3,7,9,12-34,37,39,41,43-47,49,51,53,55-56,58,60-63,65,67,71-75
+  s_1ccdf392ec8975::t_7b530e2b392e1d 2,4-6,8,10-11,50,57,59,64,66,68-70
+  s_1ccdf392ec8975::t_eab51da9a03cf7 35-36,38,40,42,48,52,54
+docker/docker-compose.yml
+  s_fe65fe3e2e4375::t_29f00ba6a3a4cc 152
+  s_fe65fe3e2e4375::t_92d5539d6b2698 454
+  s_6bb5ab12af4ca3::t_3b411a872ecb13 585-600,604
+  s_fe65fe3e2e4375::t_1950af40d26792 367
+  s_fe65fe3e2e4375::t_752216c0d05302 318
+docker/volumes/functions/_shared/leaderboards/validation.ts
+  s_fe65fe3e2e4375::t_14ecbe7eb06c5e 58
+  s_fe65fe3e2e4375::t_edfab36437c9ad 38
+  s_fe65fe3e2e4375::t_b6ac927b298706 1
+  s_fe65fe3e2e4375::t_c4fc4292dcedd1 2-4,35-37
+  s_fe65fe3e2e4375::t_9ea53d1d637133 39-41,55-57
+  s_fe65fe3e2e4375::t_ebb5f93de945ce 59-61
+  s_fe65fe3e2e4375::t_ccd9a3fb213ab5 5-34,42-54,62-78
+leaderboard/initialise.sql
+  s_fe65fe3e2e4375::t_14443988e466f5 1-128,131-132,136-161,171-172,174-238,241-243
+  s_fe65fe3e2e4375::t_a1a196a737d0eb 162-170,173
+  s_fe65fe3e2e4375::t_90546293315466 239-240
+  s_fe65fe3e2e4375::t_6312eebe08ea76 129-130,133-135
+docker/volumes/functions/_shared/leaderboards/helper.ts
+  s_fe65fe3e2e4375::t_c96824de38d782 1-6
+  s_fe65fe3e2e4375::t_bb0982f68e0d5f 7-9
+  s_fe65fe3e2e4375::t_b2eb631e314ab6 10-14
+docker/volumes/functions/get-leaderboard/index.ts
+  s_fe65fe3e2e4375::t_2d69880f4599ce 2
+  s_fe65fe3e2e4375::t_38b77c40ca0596 14,25,30,50,64,70
+  s_fe65fe3e2e4375::t_b92c7019eab1f4 1
+  s_fe65fe3e2e4375::t_4782eeda1bf331 3-5,11-13
+  s_fe65fe3e2e4375::t_6880fe2c2e65d0 15-17,22-24
+  s_fe65fe3e2e4375::t_a552a629b16fac 26-29
+  s_fe65fe3e2e4375::t_36767e1d3d15f8 31-33,47-49
+  s_fe65fe3e2e4375::t_2aebeb189fa991 51-53,61-63
+  s_fe65fe3e2e4375::t_f3e86332d49703 65-69
+  s_fe65fe3e2e4375::t_65cdc8b4fc684b 71-73
+  s_fe65fe3e2e4375::t_53ea20f5942549 6-10,18-21,34-46,54-60,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a0b09203f7d85bf9f9fd2b71fd9c0b753ae38e90",
+  "prompts": {},
+  "sessions": {
+    "s_1ccdf392ec8975": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "86923e69-1d4b-429e-aa59-b82497f3b997",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_6bb5ab12af4ca3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "832a6ffd-5684-4eeb-999d-0e23eb8af799",
+        "model": "unknown"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_fe65fe3e2e4375": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "30486fa1-46bc-4c3f-9e1f-11439f4eee92",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
