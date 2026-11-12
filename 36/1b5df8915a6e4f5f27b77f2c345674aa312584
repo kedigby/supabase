@@ -1,0 +1,39 @@
+docker/volumes/functions/submit-score/index.ts
+  s_f694a527f1b9b5::t_257b660b5db202 47-49,51
+  s_f694a527f1b9b5::t_c0ef51e9efe84b 55,60-92,94,96-122,124
+leaderboard/initialise.sql
+  s_fe65fe3e2e4375::t_f856ed17dacc1f 18-19,38-42,152,188,236-288,295-345,355-364
+docker/volumes/functions/get-leaderboard-config/index.ts
+  s_f694a527f1b9b5::t_bd21d22c2d3b07 35-40
+  s_f694a527f1b9b5::t_4757d93a21f7bd 25-27
+  s_f694a527f1b9b5::t_58372cd1da4f4a 22-24
+  s_f694a527f1b9b5::t_0d709a7904c6c6 28-30,32-34
+  s_f694a527f1b9b5::t_be489936d11f99 41-42
+  s_f694a527f1b9b5::t_51b56d129be612 1-21,31
+docker/volumes/functions/_shared/leaderboards/model.ts
+  s_f694a527f1b9b5::t_5fef0719340847 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "361b5df8915a6e4f5f27b77f2c345674aa312584",
+  "prompts": {},
+  "sessions": {
+    "s_f694a527f1b9b5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e644e63d-7482-4126-818a-cb2e89fb4782",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    },
+    "s_fe65fe3e2e4375": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "30486fa1-46bc-4c3f-9e1f-11439f4eee92",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
