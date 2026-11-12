@@ -1,0 +1,19 @@
+leaderboard/initialise.sql
+  s_fe65fe3e2e4375::t_f856ed17dacc1f 18-19,38-42,152,188,236-288,295-345,355-364
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3b1847aee3d1eaf67d4d46688cdc422eaa33bed8",
+  "prompts": {},
+  "sessions": {
+    "s_fe65fe3e2e4375": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "30486fa1-46bc-4c3f-9e1f-11439f4eee92",
+        "model": "unknown"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
