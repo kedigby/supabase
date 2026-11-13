@@ -1,0 +1,52 @@
+leaderboard/migration.sql
+  s_f694a527f1b9b5::t_6a6405e22a37aa 1-3,26-27,34-35,37-39,49-53,371
+  s_f694a527f1b9b5::t_43f6329717e984 4,12,20,28,33,36,40,43,46,54,64,67,74,101-102,113,120,161,192-193,203,218,226,235,245,258,274,287,349,352,362,365,372,381,386,406-407,420,437-438,440-442,446-447,451
+  s_f694a527f1b9b5::t_bcd2df5bc0c96e 448-450
+leaderboard/setup-guide.md
+  s_f694a527f1b9b5::t_f9a9b3bf4facd8 1,3,7-11,13,15,17,19-35,37-62,64,67,70,76,88,98,100,114,116,118-120,122,124,126,128,130-134,137,139,141,144,147,149,151-156,158,160,162,164,173,175,180-185,191-192,210,212-217,223,225-228
+  s_f694a527f1b9b5::t_42ae33230239f4 2,4-6,12,14,16,18,36,63,65-66,68-69,71-75,77-87,89-94,96-97,99,101-103,106-109,111-113,115,117,121,123,125,127,129,135-136,138,140,142-143,145-146,148,150,157,159,161,163,165-172,174,176-179,186-190,193-209,211,218-222,224
+  s_f694a527f1b9b5::t_ec725375f812e1 95,104-105,110
+docker/volumes/functions/admin-leaderboard-config/index.ts
+  s_f694a527f1b9b5::t_3bab44d3c1abcf 1-191,196-197
+  s_f694a527f1b9b5::t_d8047a2447f870 192-195
+docker/volumes/functions/_shared/leaderboards/model.ts
+  s_f694a527f1b9b5::t_cc77cb0b8bac95 30-31
+docker/volumes/functions/submit-score/index.ts
+  s_f694a527f1b9b5::t_c9767b9bbfb697 17,39-40,63,103,118
+leaderboard/plan.md
+  s_f694a527f1b9b5::t_f03790d0074c1e 45-69,158
+  s_f694a527f1b9b5::t_cd8aa5117ec18f 123-132,134
+  s_f694a527f1b9b5::t_ec725375f812e1 70,97,102,108-109,133,169-170
+  s_f694a527f1b9b5::t_fd33c8f60c8904 141
+  s_f694a527f1b9b5::t_b8eb4dd77fbba3 154-155
+  s_f694a527f1b9b5::t_944a4cbfa905e5 103
+docker/volumes/functions/get-leaderboard/index.ts
+  s_fe65fe3e2e4375::t_4782eeda1bf331 10
+  s_fe65fe3e2e4375::t_53ea20f5942549 33
+docker/volumes/functions/get-leaderboard-config/index.ts
+  s_f694a527f1b9b5::t_bf965726ba7bb4 23-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e27a56226bd1b688720e6b570f0976a5227079d3",
+  "prompts": {},
+  "sessions": {
+    "s_f694a527f1b9b5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e644e63d-7482-4126-818a-cb2e89fb4782",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_fe65fe3e2e4375": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "30486fa1-46bc-4c3f-9e1f-11439f4eee92",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
