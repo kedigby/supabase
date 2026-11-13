@@ -1,0 +1,60 @@
+docker/volumes/functions/get-leaderboard/index.ts
+  s_fe65fe3e2e4375::t_2aebeb189fa991 56
+docker/volumes/functions/submit-score/index.ts
+  s_f694a527f1b9b5::t_fc7e17df1b3ffc 3-6,49,64-65,69,74-75,77-82,86-87
+  s_f694a527f1b9b5::t_c0ef51e9efe84b 104
+  s_f694a527f1b9b5::t_871fcfab78caff 103
+leaderboard/initialise.sql
+  s_fe65fe3e2e4375::t_f856ed17dacc1f 14,332-333,367,395,399,404-405,415-416,424,433-435
+  s_f694a527f1b9b5::t_62904e199eda0e 5
+  s_f694a527f1b9b5::t_23e2cf5ac688d7 127-130,317-320
+  s_f694a527f1b9b5::t_37e58e41582474 400,402-403
+  s_fe65fe3e2e4375::t_4ec63595ff2be0 366
+  s_fe65fe3e2e4375::t_9ea95b4e90b8a7 423
+  s_fe65fe3e2e4375::t_eec5dd5b54bbe3 364
+  s_f694a527f1b9b5::t_c5cb72e725b727 46
+  s_fe65fe3e2e4375::t_72e513cee2ee77 346-347
+  s_fe65fe3e2e4375::t_14443988e466f5 9-10,12,24-25,41,106-110,326-327,331,348-360,365,422
+  s_f694a527f1b9b5::t_d3160cbf124073 47-50,79-81,83-92,95-101,103,113-114,118-124,136,138,167-173,175-222,224-312,314,325,382,385-389,391-394,396,398,408-414
+  s_fe65fe3e2e4375::t_ce0ea8fe5d967e 111
+  s_fe65fe3e2e4375::t_a1a196a737d0eb 313,316
+docker/volumes/functions/_shared/leaderboards/model.ts
+  s_f694a527f1b9b5::t_e1bd67967a3248 23-29
+leaderboard/plan.md
+  s_f694a527f1b9b5::t_f9ee30229105b6 3,7,12-40,49-51,54-55,57,59-68,74,76-78,80,82-84,87-117,125,130-135
+  s_f694a527f1b9b5::t_d28f770ea97e9f 118-122
+  s_f694a527f1b9b5::t_77d0026633d703 72
+  s_1ccdf392ec8975::t_7b530e2b392e1d 58,81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cf67c3c4d12faeddd5a8f767ca2eff4826b155fa",
+  "prompts": {},
+  "sessions": {
+    "s_1ccdf392ec8975": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "86923e69-1d4b-429e-aa59-b82497f3b997",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_f694a527f1b9b5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e644e63d-7482-4126-818a-cb2e89fb4782",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    },
+    "s_fe65fe3e2e4375": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "30486fa1-46bc-4c3f-9e1f-11439f4eee92",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
