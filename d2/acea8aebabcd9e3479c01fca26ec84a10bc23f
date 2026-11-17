@@ -1,0 +1,37 @@
+docker/volumes/functions/get-leaderboard/index.ts
+  s_fe65fe3e2e4375::t_2d69880f4599ce 2
+docker/volumes/functions/admin-leaderboard-config/index.ts
+  s_f694a527f1b9b5::t_8b0231c652f275 2
+docker/volumes/functions/get-leaderboard-config/index.ts
+  s_f694a527f1b9b5::t_1cc5371902efa6 2
+docker/volumes/functions/submit-score/index.ts
+  s_f694a527f1b9b5::t_3a48a339a35ec5 2
+leaderboard/migration.sql
+  s_f694a527f1b9b5::t_741e509c507411 419-428
+docker/volumes/functions/_shared/helper.ts
+  s_fe65fe3e2e4375::t_258164ed96815a 14-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d2acea8aebabcd9e3479c01fca26ec84a10bc23f",
+  "prompts": {},
+  "sessions": {
+    "s_f694a527f1b9b5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e644e63d-7482-4126-818a-cb2e89fb4782",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_fe65fe3e2e4375": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "30486fa1-46bc-4c3f-9e1f-11439f4eee92",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
