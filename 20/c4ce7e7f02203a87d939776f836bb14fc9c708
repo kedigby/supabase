@@ -1,0 +1,50 @@
+docker/volumes/functions/_shared/leaderboards/validation.ts
+  s_ede1aefde7789a::t_d82e0d7087d7ec 2-11,17,24,28
+docker/volumes/functions/_shared/validation-helper.ts
+  s_ede1aefde7789a::t_f8869546765b0b 31-40
+  s_ede1aefde7789a::t_c1d5275d31e95b 1-30,41-66
+docker/volumes/functions/_shared/inventory/validation.ts
+  s_ede1aefde7789a::t_22628f2cd303d2 12,18
+  s_ede1aefde7789a::t_7de7a5c2543b60 2-11,13-14
+  s_ede1aefde7789a::t_07c291c10d8d07 1
+  s_ede1aefde7789a::t_583bbdfc851939 15-17
+  s_ede1aefde7789a::t_0a5e3d0563911b 19
+apps/studio/AGENTS.md
+  s_1ccdf392ec8975::t_6e3bc417f1b02e 91-100
+docker/volumes/functions/get-catalogue-item/index.ts
+  s_ede1aefde7789a::t_d94f2bfa4af0b3 1-54
+docker/volumes/functions/get-catalogue/index.ts
+  s_ede1aefde7789a::t_503d7b57e34cdd 1-60
+docker/volumes/functions/get-inventory/index.ts
+  s_ede1aefde7789a::t_8cf4e442597717 1-23
+docker/volumes/functions/get-wallet/index.ts
+  s_ede1aefde7789a::t_344916ab47921e 1-23
+docker/volumes/functions/purchase-catalogue-item/index.ts
+  s_ede1aefde7789a::t_6326e06c8ddc09 1-23
+inventory/migration.sql
+  s_ede1aefde7789a::t_8dae8bb47054ae 559-819,841-845
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "20c4ce7e7f02203a87d939776f836bb14fc9c708",
+  "prompts": {},
+  "sessions": {
+    "s_1ccdf392ec8975": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "86923e69-1d4b-429e-aa59-b82497f3b997",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_ede1aefde7789a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6dfa9299-d742-4b00-a2b8-7bd5861a2b3d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
