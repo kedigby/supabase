@@ -1,0 +1,42 @@
+gamelift/migration.sql
+  s_8be53d23d64e5d::t_338b1eb886c4e3 1-2
+  s_8be53d23d64e5d::t_5502dbffe73049 108
+  s_8be53d23d64e5d::t_743617c9af8af3 158-176
+  s_8be53d23d64e5d::t_90c86c41ed2367 47-107
+  s_8be53d23d64e5d::t_fd5b7450eb2e3b 109-154
+  s_8be53d23d64e5d::t_b8515a43e0c770 155-157
+inventory/migration.sql
+  s_ede1aefde7789a::t_7772f173767ab5 173,349,434
+  h_a0be628146bb18 27-28,31,35-44,88-114,117-118,126-128,130,137,141,143,148,150,157,160,166-168,170-172,179-181,189,205-206,208-209,217-219,225,231-232,234-257,264-293,295-323,327-342,344-348,350-357,359-426,429-433,435-442,444-689,691,697-703,709-710,712-714,716-718,726-727,729,734
+  s_ede1aefde7789a::t_1bd2910833b44d 358,428,443
+  s_ede1aefde7789a::t_4e8fabac15eaa0 737-739
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c425edbcd491d57522ea7081091de7ffd5aaa385",
+  "prompts": {},
+  "humans": {
+    "h_a0be628146bb18": {
+      "author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  },
+  "sessions": {
+    "s_8be53d23d64e5d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d992f056-742b-4ea9-b8dd-6d8c34280db1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_ede1aefde7789a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6dfa9299-d742-4b00-a2b8-7bd5861a2b3d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
