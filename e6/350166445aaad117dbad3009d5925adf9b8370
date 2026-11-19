@@ -1,0 +1,48 @@
+gamelift/migration.sql
+  s_8be53d23d64e5d::t_5502dbffe73049 108
+  s_8be53d23d64e5d::t_b8515a43e0c770 155-157
+  s_8be53d23d64e5d::t_fd5b7450eb2e3b 109-154
+  s_8be53d23d64e5d::t_743617c9af8af3 158-176
+  s_8be53d23d64e5d::t_338b1eb886c4e3 1-2
+  s_8be53d23d64e5d::t_90c86c41ed2367 47-107
+inventory/migration.sql
+  s_ede1aefde7789a::t_7e116d352c06d8 182,191,201,376,461
+  s_ede1aefde7789a::t_63b29d03e16114 242
+  s_ede1aefde7789a::t_cbff2258d60676 222,473-483
+  s_ede1aefde7789a::t_e80c44069153c2 213-221
+  h_a0be628146bb18 27-28,31,35-44,88-114,117-118,126-128,130,137,141,143,148,150,157,160,166-168,170-172,179-181,189,205-206,208-209,231-233,239,241,245-246,248-271,278-307,309-362,364-371,373-375,377-419,423-441,443-447,449-456,458-460,462,464-471,485-561,567,569-570,572-573,575-576,578-588
+  s_ede1aefde7789a::t_7772f173767ab5 173,363
+  s_ede1aefde7789a::t_1bd2910833b44d 372,442,457
+  s_ede1aefde7789a::t_1dfaffcf1dbb59 212,223-225,472,484
+inventory/seed.sql
+  h_a0be628146bb18 1-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e6350166445aaad117dbad3009d5925adf9b8370",
+  "prompts": {},
+  "humans": {
+    "h_a0be628146bb18": {
+      "author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  },
+  "sessions": {
+    "s_8be53d23d64e5d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d992f056-742b-4ea9-b8dd-6d8c34280db1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_ede1aefde7789a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6dfa9299-d742-4b00-a2b8-7bd5861a2b3d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
