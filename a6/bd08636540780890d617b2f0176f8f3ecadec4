@@ -1,0 +1,50 @@
+inventory/migration.sql
+  s_3d23f745ecbc37::t_cd492cdb4edd36 872
+  s_f28f3af1f5f162::t_fd50cae86790ff 137-153
+  s_3d23f745ecbc37::t_ef8f1349942174 104-105,130-131,164,176,269-270,289-307
+  s_f28f3af1f5f162::t_3b7233a41a16d0 984-1005
+  s_f28f3af1f5f162::t_8acdd2453bdfa9 720,722
+  s_f28f3af1f5f162::t_2a4645ab978ba9 621,630-659,661-662,668-669,672,674-676,687
+  s_3d23f745ecbc37::t_8de558f0e081ce 673,866,1006-1028
+  s_3d23f745ecbc37::t_739320d53c35a8 874,876,915-916,978-979
+docker/volumes/functions/_shared/inventory/model.ts
+  s_3d23f745ecbc37::t_e2e6ecdb9f491f 68-82
+docker/volumes/functions/_shared/db-error.ts
+  s_3d23f745ecbc37::t_261875edd047af 1-50
+docker/volumes/functions/purchase-catalogue-item/index.ts
+  s_3d23f745ecbc37::t_9ca59ec0912dbb 4,57-58,63-67,69
+profile/migration.sql
+  s_06f36774e4d1d4::t_3b193251fd34ca 32-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a6bd08636540780890d617b2f0176f8f3ecadec4",
+  "prompts": {},
+  "sessions": {
+    "s_06f36774e4d1d4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "785a676e-a76d-4007-af48-c4b51887eb26",
+        "model": "unknown"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_3d23f745ecbc37": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9c8615b0-ac70-44a6-a60a-5383ff4ca611",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_f28f3af1f5f162": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "31dcc07e-99f9-4b26-938e-a56627ca2fc7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
