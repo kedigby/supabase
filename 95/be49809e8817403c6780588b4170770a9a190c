@@ -1,0 +1,28 @@
+inventory/migration.sql
+  s_3d23f745ecbc37::t_739320d53c35a8 832,834,873-874,936-937
+  s_3d23f745ecbc37::t_ef8f1349942174 104-105,130-131,147,159,252-253,272-290
+  s_3d23f745ecbc37::t_cd492cdb4edd36 830
+  s_3d23f745ecbc37::t_4e2d967144e713 942
+  s_3d23f745ecbc37::t_c5e9fa942dbaaa 943-945
+  s_3d23f745ecbc37::t_8de558f0e081ce 625-627,824,956-986
+docker/volumes/functions/purchase-catalogue-item/index.ts
+  s_3d23f745ecbc37::t_9ca59ec0912dbb 4,57-58,63-67,69
+docker/volumes/functions/_shared/inventory/model.ts
+  s_3d23f745ecbc37::t_e2e6ecdb9f491f 68-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "95be49809e8817403c6780588b4170770a9a190c",
+  "prompts": {},
+  "sessions": {
+    "s_3d23f745ecbc37": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9c8615b0-ac70-44a6-a60a-5383ff4ca611",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
