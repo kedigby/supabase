@@ -1,0 +1,19 @@
+inventory/migration.sql
+  s_3d23f745ecbc37::t_ef8f1349942174 104-105,130-131,158,251-252,271-289
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6825ed14e933b7e086ddaa084b527ecd766abda3",
+  "prompts": {},
+  "sessions": {
+    "s_3d23f745ecbc37": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9c8615b0-ac70-44a6-a60a-5383ff4ca611",
+        "model": "unknown"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
