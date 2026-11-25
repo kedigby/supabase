@@ -1,0 +1,16 @@
+docker/volumes/functions/inventory/index.ts
+  h_a0be628146bb18 1,3-5,7,9-10,12-15,17-21,23-26,28-31,33-37,39-42,44-55,57-64
+docker/volumes/functions/profile/index.ts
+  h_a0be628146bb18 27,32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7e79f38fc49375886d0284c3d4afdc5fa8ed6237",
+  "prompts": {},
+  "humans": {
+    "h_a0be628146bb18": {
+      "author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
