@@ -1,0 +1,99 @@
+leaderboard/migration.sql
+  s_124666beee1d5b::t_a5f5720ef3895f 430-432,435-459,461
+  s_124666beee1d5b::t_5db35965b967fb 33-36,433,460
+  s_124666beee1d5b::t_75fd23c1e8f1ef 18,44-49,66,69
+docker/volumes/functions/deno.jsonc
+  s_f28f3af1f5f162::t_0c1f3e1662cb2f 3
+docker/volumes/functions/_shared/leaderboards/helper.ts
+  s_124666beee1d5b::t_2e5651c11998b7 264
+  s_124666beee1d5b::t_0c2d72b6cdd5a4 128
+  s_124666beee1d5b::t_e2776430e63730 427-428
+  s_124666beee1d5b::t_8022ac23ff405c 287
+  s_124666beee1d5b::t_a6118cda2ea991 373,379-381
+  s_124666beee1d5b::t_1fa37701cd5fee 29,62,108-109,111-119,232,252,280,404,453
+  s_124666beee1d5b::t_049d861e582399 259-260
+  s_124666beee1d5b::t_c7e3cdbddd4c89 179
+  s_124666beee1d5b::t_9891d428c5658a 236-237
+  s_124666beee1d5b::t_13363b77356a77 360
+  s_124666beee1d5b::t_0783aa6621beac 376,383-384
+  s_124666beee1d5b::t_4bbf638f1a8d78 406,414-424
+  s_124666beee1d5b::t_f6aba4a880cfd6 410
+  s_124666beee1d5b::t_4f02ca016b74b7 254-257
+  s_124666beee1d5b::t_92ad8fe706d12b 26-28
+  s_124666beee1d5b::t_3db9b99e34f5ac 30-32
+  s_124666beee1d5b::t_f86c9c8908661c 59-61
+  s_124666beee1d5b::t_3ff89c49e38159 63-65
+  s_124666beee1d5b::t_2a59fce984d866 125-127
+  s_124666beee1d5b::t_d6e52f705bab5e 129-131
+  s_124666beee1d5b::t_20b51b1dba8bc0 176-178
+  s_124666beee1d5b::t_34e0f6af2d703d 180-182
+  s_124666beee1d5b::t_e2ce4791d874d6 229-231
+  s_124666beee1d5b::t_177ef3bcb055e3 233-235
+  s_124666beee1d5b::t_4a614ce0d9710d 238-240,249-251
+  s_124666beee1d5b::t_136828efe89d87 253
+  s_124666beee1d5b::t_e01b4630e2d0ed 258
+  s_124666beee1d5b::t_0d2a86fa62f9d4 261-263
+  s_124666beee1d5b::t_96b189e8de8b6f 265-267,277-279
+  s_124666beee1d5b::t_e1d977e8c84cc2 281-286
+  s_124666beee1d5b::t_78524d97e852a7 288-290
+  s_124666beee1d5b::t_c84959b748df25 358-359
+  s_124666beee1d5b::t_2a1b2e2295fea7 361-363
+  s_124666beee1d5b::t_b940ed18dd119a 372
+  s_124666beee1d5b::t_43098ede898f55 374-375
+  s_124666beee1d5b::t_834a5290401b1d 377-378
+  s_124666beee1d5b::t_aaa6553b9fba51 382
+  s_124666beee1d5b::t_6e666e81c14fbe 385-387,401-403
+  s_124666beee1d5b::t_76e47adc1dba81 405
+  s_124666beee1d5b::t_d4207585d5ee31 407-409
+  s_124666beee1d5b::t_4b4cbe534686ba 411-413
+  s_124666beee1d5b::t_49d676020c4377 425-426
+  s_124666beee1d5b::t_b2da9c8d995742 429-431,450-452
+  s_124666beee1d5b::t_0124ce2da1d2df 1-5,22-25,33-44,50-58,121-124,132-169,172-175,183-189,191-201,203,205-228,241-248,268-276,291-322,324-339,342-347,350-356,364,367-370,388-400,432-449
+docker/volumes/functions/leaderboard/index.ts
+  s_f28f3af1f5f162::t_2789c900aec87a 2-7,9,11-12,14,22-24,26-29,40,42-43,61-64,74-79,93
+  s_f28f3af1f5f162::t_12e3730186c859 33-35,67-69,84
+  s_f28f3af1f5f162::t_ebda9551f1faff 15,17
+  s_f28f3af1f5f162::t_bd6f0ee638ff14 31
+  s_f28f3af1f5f162::t_e72eed583547df 47-57
+  s_f28f3af1f5f162::t_f896cf46166a33 70-72
+  s_f28f3af1f5f162::t_ba70d138924fd9 18
+  s_f28f3af1f5f162::t_b586bd8f73a000 19-21
+  s_f28f3af1f5f162::t_0dd5daec1a4c52 45-46
+  s_f28f3af1f5f162::t_573d116d146215 59-60
+  s_f28f3af1f5f162::t_c3bab6b14883dc 30
+  s_f28f3af1f5f162::t_d6c056771e5f94 36-39
+  s_f28f3af1f5f162::t_acfd87a120d00e 44
+  s_f28f3af1f5f162::t_43568d73316786 66
+  s_f28f3af1f5f162::t_cf92ff6c828d21 73
+  s_f28f3af1f5f162::t_7cd54df8ee5b98 80-83
+  s_f28f3af1f5f162::t_89a6bd799d3906 85-87,90-92
+  s_f28f3af1f5f162::t_b185d547f57ee7 94-96
+  s_f28f3af1f5f162::t_83a9c28cccd58b 88-89
+docker/volumes/functions/_shared/leaderboards/validation.ts
+  s_f28f3af1f5f162::t_2a1aa20ce73431 9,22-34,36-55,57-62
+  s_f28f3af1f5f162::t_9e878bb2f497e7 56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6fedb4c83f5e9fea64299f0d0b5be9efe2b324d1",
+  "prompts": {},
+  "sessions": {
+    "s_124666beee1d5b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6ace2a2c-2d4e-4f5d-ac16-598dbe1165b5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    },
+    "s_f28f3af1f5f162": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "31dcc07e-99f9-4b26-938e-a56627ca2fc7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
