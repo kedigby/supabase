@@ -1,0 +1,20 @@
+inventory/migration.sql
+  s_124666beee1d5b::t_30f991364be169 994-1011
+  s_124666beee1d5b::t_e0c1e4bec10b28 1034-1042
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "356c3947238f82b156adf4144fa01d9cabb2d828",
+  "prompts": {},
+  "sessions": {
+    "s_124666beee1d5b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6ace2a2c-2d4e-4f5d-ac16-598dbe1165b5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
