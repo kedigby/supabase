@@ -1,0 +1,32 @@
+docker/volumes/functions/profile/index.ts
+  h_a0be628146bb18 27,32
+inventory/migration.sql
+  s_124666beee1d5b::t_07780142acde2d 198-205
+  s_124666beee1d5b::t_19cc6d976ff458 195-197
+docker/volumes/functions/inventory/index.ts
+  h_a0be628146bb18 1,3,5-6,8,10-11,22-25,27-31,33-36,38-41,43-47,49-52,54-58,60,62-65,67-70,72-74
+  h_a0be628146bb18 4,13-20
+inventory/seed.sql
+  h_a0be628146bb18 166,196-228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7898e563cc02a8e711de35665cc97f33d07dd9df",
+  "prompts": {},
+  "humans": {
+    "h_a0be628146bb18": {
+      "author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  },
+  "sessions": {
+    "s_124666beee1d5b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6ace2a2c-2d4e-4f5d-ac16-598dbe1165b5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
