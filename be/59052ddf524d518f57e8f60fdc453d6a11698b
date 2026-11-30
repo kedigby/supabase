@@ -1,0 +1,36 @@
+docker/volumes/functions/tests/push/index.test.ts
+  s_28190873581267::t_223c5c03aa8ffd 3,7-12,61
+  s_28190873581267::t_05d1bfdc82c662 2,5-6,13-19,21-60
+  s_28190873581267::t_62eefe8568f006 20
+  s_28190873581267::t_2733c465da4282 1
+  s_28190873581267::t_7678af4a441a00 4
+  s_28190873581267::t_0c4d98957c0ac4 62
+docker/volumes/functions/_shared/one-signal/helper.ts
+  s_f1da8e318f24e0::t_3a45022a20ffcb 28-30,66-79,89,100-119,125-128,144,148-151,166,179,196,205,234-238,243,257,295-298,326-329,344-361,364-375,393-402
+docker/volumes/functions/push/index.ts
+  s_f1da8e318f24e0::t_984ba8219f3947 5-6,24,49,55,60,62,66,68,71,73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "be59052ddf524d518f57e8f60fdc453d6a11698b",
+  "prompts": {},
+  "sessions": {
+    "s_28190873581267": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5dee7ad8-dd40-4d5d-918b-a3e7a1ad1893",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_f1da8e318f24e0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ffbcb33-a808-4374-8b75-1e48b6061f3d",
+        "model": "unknown"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
