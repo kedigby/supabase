@@ -1,0 +1,37 @@
+docker/volumes/functions/_shared/push/logic.ts
+  s_404e165bab6552::t_13777b9c1a0cad 143-144
+  s_404e165bab6552::t_e26d75ced045b1 36
+  s_404e165bab6552::t_6d086e1f14f9a0 140-142
+  s_404e165bab6552::t_55480f11dee8d6 11,41,52-54,57-60,67-68,86,90
+docker/volumes/functions/tests/_shared/push/adapters/supabase-repository.test.ts
+  s_404e165bab6552::t_acab91b8e13a96 16-17,23-25,30
+  s_404e165bab6552::t_a3d52dfc14ee8e 43-44,46,49-54,58,60
+  s_404e165bab6552::t_e4e483cd2565df 27-29
+docker/volumes/functions/tests/helper.ts
+  s_404e165bab6552::t_b7920e58d38067 4-12
+  s_404e165bab6552::t_6c18b529950e55 34
+docker/volumes/functions/tests/_shared/push/logic.test.ts
+  s_404e165bab6552::t_5e41d1b056f338 9-10,25-28,31-36,41,48-65,79-84,87-88,90-91,108-109,117-119,127-128
+docker/volumes/functions/tests/_shared/push/service.test.ts
+  s_404e165bab6552::t_4c034c31bbda26 4,12-15,21,34-35,37,66,70-71,73,75-99,105,110,114,124,130-131,153,159,169,171,174,177,180,224,241
+docker/volumes/functions/tests/push/app.test.ts
+  s_404e165bab6552::t_55bf6f28ba4d19 27,52,54,173
+docker/volumes/functions/tests/push/index.test.ts
+  s_404e165bab6552::t_e1e87184fa4c1e 39,54,71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b31b892547a683ae03443e76abe37dc7a680c033",
+  "prompts": {},
+  "sessions": {
+    "s_404e165bab6552": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c6748e6a-f383-4159-9068-225c863b5984",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
