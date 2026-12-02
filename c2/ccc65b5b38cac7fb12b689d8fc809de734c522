@@ -1,0 +1,22 @@
+apps/studio/components/interfaces/Integrations/Landing/Integrations.constants.tsx
+  s_813fa3581cf5b5::t_5f402026cbb753 550
+  s_813fa3581cf5b5::t_3d5064e2bbbac5 549
+  s_813fa3581cf5b5::t_0be902fda019b7 551-553
+  s_813fa3581cf5b5::t_e490ebbf266392 554-582
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c2ccc65b5b38cac7fb12b689d8fc809de734c522",
+  "prompts": {},
+  "sessions": {
+    "s_813fa3581cf5b5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e2e764fd-b000-43c5-8fe8-52f74422e0a8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
