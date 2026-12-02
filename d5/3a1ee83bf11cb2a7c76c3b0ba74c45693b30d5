@@ -1,0 +1,67 @@
+examples/edge-functions/supabase/functions/profile/deno.json
+  s_404e165bab6552::t_6e573111af9d1f 1-6
+examples/edge-functions/supabase/functions/profile/index.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-58
+examples/edge-functions/supabase/migrations/20261116095401_leaderboard.sql
+  s_404e165bab6552::t_6e573111af9d1f 1-461
+examples/edge-functions/supabase/migrations/20261123134420_inventory.sql
+  s_404e165bab6552::t_6e573111af9d1f 1-1081
+examples/edge-functions/supabase/functions/_shared/inventory/helper.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-263
+examples/edge-functions/supabase/functions/_shared/db-error.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-50
+examples/edge-functions/supabase/functions/_shared/helper.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-26
+examples/edge-functions/supabase/functions/_shared/validation-helper.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-80
+examples/edge-functions/supabase/functions/profile/README.md
+  s_404e165bab6552::t_6e573111af9d1f 1-53
+examples/edge-functions/supabase/functions/_shared/leaderboards/helper.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-478
+examples/edge-functions/supabase/migrations/20261117121200_profile.sql
+  s_404e165bab6552::t_6e573111af9d1f 1-66
+examples/edge-functions/supabase/functions/_shared/profile/helper.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-103
+examples/edge-functions/supabase/functions/inventory/deno.json
+  s_404e165bab6552::t_6e573111af9d1f 1-6
+examples/edge-functions/supabase/functions/_shared/profile/validation.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-18
+examples/edge-functions/supabase/functions/inventory/index.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-89
+examples/edge-functions/app/package.json
+  s_404e165bab6552::t_6ed4e330b110c9 8,31-32
+examples/edge-functions/supabase/functions/_shared/inventory/validation.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-48
+examples/edge-functions/supabase/functions/inventory/README.md
+  s_404e165bab6552::t_6e573111af9d1f 1-67
+examples/edge-functions/supabase/functions/leaderboard/deno.json
+  s_404e165bab6552::t_6e573111af9d1f 1-6
+examples/edge-functions/supabase/functions/_shared/leaderboards/model.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-26
+examples/edge-functions/supabase/functions/_shared/inventory/model.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-88
+examples/edge-functions/supabase/functions/_shared/profile/model.ts
+  s_404e165bab6552::t_6e573111af9d1f 1-3
+examples/edge-functions/supabase/functions/leaderboard/README.md
+  s_404e165bab6552::t_6e573111af9d1f 1-68
+examples/edge-functions/supabase/functions/_shared/leaderboards/validation.ts
+  s_404e165bab6552::t_db4ae6f687a523 1-71
+examples/edge-functions/supabase/functions/leaderboard/index.ts
+  s_404e165bab6552::t_626039777f66fe 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d53a1ee83bf11cb2a7c76c3b0ba74c45693b30d5",
+  "prompts": {},
+  "sessions": {
+    "s_404e165bab6552": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c6748e6a-f383-4159-9068-225c863b5984",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
