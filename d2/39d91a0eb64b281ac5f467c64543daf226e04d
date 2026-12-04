@@ -1,0 +1,42 @@
+docker/docker-compose.yml
+  s_9afda3426bf860::t_ff2fdae5a90ccd 474
+  s_9afda3426bf860::t_63d3d0c79a2b7d 473
+  s_9afda3426bf860::t_110042ccfb92eb 441-446
+docker/volumes/functions/_shared/gamelift/helper.ts
+  s_9afda3426bf860::t_677167e853948e 11-13
+  s_9afda3426bf860::t_0536aa78adf874 14
+  s_9afda3426bf860::t_c78518fbafd4da 15-17
+  s_1b0a720b09e8f3::t_dbcf5ffebb1174 1-10,18-119
+docker/volumes/functions/gamelift/index.ts
+  s_1b0a720b09e8f3::t_eadd2ce4635008 5,7-8,10,26,28
+  s_9afda3426bf860::t_bb57165b12cee3 2-4
+  s_9afda3426bf860::t_660233c2fec14e 14-20,23
+  s_9afda3426bf860::t_9c476c128daf8f 12-13
+  s_9afda3426bf860::t_27161ceb8d578a 24
+docker/.gitignore
+  s_9afda3426bf860::t_a37dad3f929e26 17-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d239d91a0eb64b281ac5f467c64543daf226e04d",
+  "prompts": {},
+  "sessions": {
+    "s_1b0a720b09e8f3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "25059093-a353-40b6-82fc-cf727d021fc0",
+        "model": "unknown"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_9afda3426bf860": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2a25249f-f7b2-40b7-9561-f31382738ed9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
