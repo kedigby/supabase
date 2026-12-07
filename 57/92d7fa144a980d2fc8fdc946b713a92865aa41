@@ -1,0 +1,19 @@
+supabase/config.toml
+  s_b0ead2d783895c::t_479b04780ebc7c 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5792d7fa144a980d2fc8fdc946b713a92865aa41",
+  "prompts": {},
+  "sessions": {
+    "s_b0ead2d783895c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d532016a-0169-421b-8e0f-a54a7c85f31f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
