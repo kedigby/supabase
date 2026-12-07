@@ -1,0 +1,92 @@
+examples/gamelift-flexmatch/lambda/tsconfig.json
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-39,41-42
+  s_b0ead2d783895c::t_e5b6899d984ae0 40
+examples/gamelift-flexmatch/deployment.md
+  s_b0ead2d783895c::t_bddc042633165b 1-195,197-235
+  s_b0ead2d783895c::t_23e6d170e25552 196
+examples/gamelift-flexmatch/lambda/lib/matchmaking-event-processor.ts
+  s_b0ead2d783895c::t_786fa0c64dddb6 2-6,9-63
+  s_b0ead2d783895c::t_4de892c29850ec 1
+  s_b0ead2d783895c::t_1f81c0d96ef258 7-8
+examples/gamelift-flexmatch/lambda/events/matchmaking-succeeded.json
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-59
+examples/gamelift-flexmatch/lambda/handler.ts
+  s_b0ead2d783895c::t_786fa0c64dddb6 7-32
+  s_b0ead2d783895c::t_5aec86377126b0 4-6
+examples/gamelift-flexmatch/cloudformation/gamelift-iam.json
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-244
+examples/gamelift-flexmatch/lambda/.gitignore
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-4
+examples/gamelift-flexmatch/supabase-deployment.md
+  s_b0ead2d783895c::t_bddc042633165b 1-121
+examples/gamelift-flexmatch/lambda/package.json
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-31
+examples/edge-functions/supabase/functions/gamelift/README.md
+  s_b0ead2d783895c::t_18dfbed4c61604 11,52
+examples/gamelift-flexmatch/cloudformation/gamelift-matchmaking.json
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-218
+examples/gamelift-flexmatch/lambda/lib/message-processor.ts
+  s_b0ead2d783895c::t_786fa0c64dddb6 3-6,9-36
+  s_b0ead2d783895c::t_2a500526835d00 1-2
+  s_b0ead2d783895c::t_eaaff42ae7f2ee 7-8
+examples/gamelift-flexmatch/cloudformation/eventbridge.json
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-195
+examples/gamelift-flexmatch/lambda/lib/data-service.ts
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-166
+examples/gamelift-flexmatch/game-server/install.sh
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-5
+examples/gamelift-flexmatch/lambda/lib/models.ts
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-4,6-234
+  s_b0ead2d783895c::t_a74af01c36aaba 5
+examples/gamelift-flexmatch/.gitignore
+  s_b0ead2d783895c::t_18dfbed4c61604 1-8
+examples/gamelift-flexmatch/game-server/config.yaml
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-11
+examples/gamelift-flexmatch/lambda/lib/db-models.ts
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-11
+examples/gamelift-flexmatch/README.md
+  s_b0ead2d783895c::t_18dfbed4c61604 1-42,44-61
+  s_b0ead2d783895c::t_bc9767ca37d85c 43
+examples/gamelift-flexmatch/cloudformation/gamelift-events-lambda.json
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-147
+examples/gamelift-flexmatch/lambda/build.mjs
+  s_b0ead2d783895c::t_786fa0c64dddb6 2-20
+  s_b0ead2d783895c::t_6fac40678f9d92 1
+  s_b0ead2d783895c::t_aec378fdc18907 21
+examples/gamelift-flexmatch/lambda/events/matchmaking-search.json
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-24
+examples/gamelift-flexmatch/game-server/config.windows.yaml
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-24
+examples/gamelift-flexmatch/lambda/.env.example
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-2
+  s_b0ead2d783895c::t_e971f4efa91514 3
+examples/gamelift-flexmatch/game-server/README.md
+  s_b0ead2d783895c::t_bddc042633165b 1-208
+examples/gamelift-flexmatch/lambda/local-test.ts
+  s_b0ead2d783895c::t_786fa0c64dddb6 2,4-215
+  s_b0ead2d783895c::t_e042cfa38686fe 1
+  s_b0ead2d783895c::t_06a3269141dec5 3
+examples/gamelift-flexmatch/lambda/events/potential-match-created.json
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-34
+examples/gamelift-flexmatch/lambda/lib/config.ts
+  s_b0ead2d783895c::t_786fa0c64dddb6 2-47
+  s_b0ead2d783895c::t_c13563cf3249ca 1
+examples/gamelift-flexmatch/lambda/events/game-session-placement.json
+  s_b0ead2d783895c::t_786fa0c64dddb6 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7463ae1842b3259d54da5d2163ace980b2a97512",
+  "prompts": {},
+  "sessions": {
+    "s_b0ead2d783895c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d532016a-0169-421b-8e0f-a54a7c85f31f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
