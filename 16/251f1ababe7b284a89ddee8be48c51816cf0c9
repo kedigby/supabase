@@ -1,0 +1,112 @@
+gamelift/.gitignore
+  s_b0ead2d783895c::t_48da9cb89fd51e 1-5
+gamelift/cloudformation/gamelift-events-lambda.json
+  s_b0ead2d783895c::t_be3bc8e7ce3a6a 1-21,23-154
+  s_b0ead2d783895c::t_8746bd5caab53a 22
+docker/volumes/functions/gamelift/index.ts
+  s_b0ead2d783895c::t_8a857f91735337 11-12
+  s_b0ead2d783895c::t_8b398f6b94d161 15
+docker/volumes/functions/_shared/gamelift/gamelift-repository.ts
+  s_b0ead2d783895c::t_6cda74f89cd761 49
+  s_b0ead2d783895c::t_5cc37ac02540d3 2
+  s_b0ead2d783895c::t_2eb9f97530abd4 28
+  s_b0ead2d783895c::t_7c9a408e85a734 121
+  s_b0ead2d783895c::t_1304cc3645bb8f 3,9
+docker/volumes/functions/tests/_shared/gamelift/gamelift-helper.test.ts
+  s_b0ead2d783895c::t_8a8225dcae0d16 1-151
+gamelift/cloudformation/gamelift-matchmaking.json
+  s_b0ead2d783895c::t_c34a58ae4d8939 1-244
+docker/volumes/functions/_shared/gamelift/models.ts
+  s_b0ead2d783895c::t_ac63380e8a47dc 4
+  s_b0ead2d783895c::t_d9a63cf5013d70 38,42,44-47
+  s_b0ead2d783895c::t_e3f3a7e8ffd138 65
+  s_b0ead2d783895c::t_890033ca427b3b 20,50-57,60-61,70-71
+docker/volumes/functions/gamelift/app.ts
+  s_b0ead2d783895c::t_f5a30672a00356 2-3
+  s_b0ead2d783895c::t_bb5dd5a4e97e00 37
+gamelift/lambda/build.mjs
+  s_b0ead2d783895c::t_1c999752935240 1-10,17-21
+  s_b0ead2d783895c::t_23a66bdd04b6b2 11-13
+  s_b0ead2d783895c::t_486bf10f439e1d 14-16
+docker/volumes/functions/tests/_shared/gamelift/gamelift-repository.test.ts
+  s_b0ead2d783895c::t_bd92c07b20f70f 1-180
+docker/volumes/functions/tests/_shared/gamelift/fakes.ts
+  s_b0ead2d783895c::t_d8bd360d6529f9 1-106
+docker/volumes/functions/_shared/gamelift/validation.ts
+  s_b0ead2d783895c::t_169fa8e95310c9 1-44
+gamelift/lambda/handler.ts
+  s_b0ead2d783895c::t_271a9bbda0ee36 3,8-11
+  s_b0ead2d783895c::t_bd9e71685deca2 2
+gamelift/lambda/tsconfig.json
+  s_b0ead2d783895c::t_fcd8cbd2938cac 11,13
+gamelift/cloudformation/gamelift-iam.json
+  s_b0ead2d783895c::t_3319f4c385b104 11,14,19-28,101
+  s_b0ead2d783895c::t_09b118a5bf1e30 160
+  s_b0ead2d783895c::t_5805594560cafd 85,94,173,175-219
+  s_b0ead2d783895c::t_418b332d76aaaf 10
+  s_b0ead2d783895c::t_d5fe3bff9b52f1 12-13
+  s_b0ead2d783895c::t_41698e30860340 82-84
+  s_b0ead2d783895c::t_31a1d6c37d9521 86-88,91-93
+  s_b0ead2d783895c::t_f6074de7b69564 95-100
+  s_b0ead2d783895c::t_8fbffeb3e0fcac 67-81,89-90,127
+gamelift/lambda/.gitignore
+  s_b0ead2d783895c::t_7326e7fe97d2cf 1-4
+gamelift/deployment.md
+  s_b0ead2d783895c::t_6fe55eeeb81839 91-92,94
+  s_b0ead2d783895c::t_4ba699762341c8 221,223,225-245,247,249-361
+  s_b0ead2d783895c::t_fb10e309d7b089 113-114
+  s_b0ead2d783895c::t_a25fc4a4d64934 2-51,53-90,93,95-112,115-220,222,224,246,248,362-365,367-428
+  s_b0ead2d783895c::t_2e10205dee80b4 1
+  s_b0ead2d783895c::t_b09543a6285e36 52
+  s_b0ead2d783895c::t_014da7d0913663 366
+gamelift/cloudformation/eventbridge.json
+  s_b0ead2d783895c::t_a4694b5700ab0b 3-12,14-22,30-60
+  s_b0ead2d783895c::t_99610582b49d9f 204-218
+gamelift/game-server-wrapper.md
+  s_b0ead2d783895c::t_9c80fa6c4c7262 1-54,60-181,183-206
+  s_b0ead2d783895c::t_a19bb8ffeae20c 55-59
+  s_b0ead2d783895c::t_5d4df855baf07b 182
+docker/volumes/functions/_shared/gamelift/handler-service.ts
+  s_b0ead2d783895c::t_b9ab96b1a8e273 15
+  s_b0ead2d783895c::t_8a685b67464274 6,8,12-14,16-19,23,28,34-49,56,61,64,79-80
+gamelift/lambda/package.json
+  s_b0ead2d783895c::t_bb697d1ede4c14 14
+  s_b0ead2d783895c::t_1f0c27fa7a66dd 15
+  s_b0ead2d783895c::t_09afbb85df5100 7-9,12-13
+  s_b0ead2d783895c::t_53f7413881bb9b 21
+gamelift/lambda/lib/config.ts
+  s_b0ead2d783895c::t_da0f3bd83af645 9-10
+  s_b0ead2d783895c::t_b3dfb18c7c6a9a 1-8,11-47
+docker/volumes/functions/tests/gamelift/app.test.ts
+  s_b0ead2d783895c::t_8cda59fc312513 1-121
+gamelift/fakegame/install.sh
+  s_b0ead2d783895c::t_2542800ab1fdf3 2-5
+docker/volumes/functions/tests/_shared/gamelift/validation.test.ts
+  s_b0ead2d783895c::t_38c84fcd5fdd5b 1-59
+docker/volumes/functions/tests/_shared/gamelift/handler-service.test.ts
+  s_b0ead2d783895c::t_9923b2a1596dc9 127-128
+  s_b0ead2d783895c::t_ea2ace381c956d 1-126,129-187
+docker/volumes/functions/_shared/gamelift/gamelift-helper.ts
+  s_b0ead2d783895c::t_70d8a51b5638bd 84-86,92
+  s_b0ead2d783895c::t_56453e0d7e0566 114
+  s_b0ead2d783895c::t_ea66e8bc95640e 13,15-24,26-27
+  s_b0ead2d783895c::t_42607865b6a2e4 55-56,74
+gamelift/fakegame/config.yaml
+  s_b0ead2d783895c::t_f1453bfbb99152 9-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "16251f1ababe7b284a89ddee8be48c51816cf0c9",
+  "prompts": {},
+  "sessions": {
+    "s_b0ead2d783895c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d532016a-0169-421b-8e0f-a54a7c85f31f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
