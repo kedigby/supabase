@@ -1,0 +1,14 @@
+examples/edge-functions/supabase/migrations/20261207120000_gamelift.sql
+  h_a0be628146bb18 140-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e4710eccef3d33818c4b9fecc4bf30b0c3e4378e",
+  "prompts": {},
+  "humans": {
+    "h_a0be628146bb18": {
+      "author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
