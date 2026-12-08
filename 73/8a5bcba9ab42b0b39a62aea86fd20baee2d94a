@@ -1,0 +1,14 @@
+gamelift/migration.sql
+  h_a0be628146bb18 140-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "738a5bcba9ab42b0b39a62aea86fd20baee2d94a",
+  "prompts": {},
+  "humans": {
+    "h_a0be628146bb18": {
+      "author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
