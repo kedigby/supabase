@@ -1,0 +1,31 @@
+apps/studio/components/interfaces/Integrations/PostHog/OverviewTab.tsx
+  s_d27c2eec868567::t_bfbe8e0af5e330 20,115-127,212
+apps/studio/components/interfaces/Integrations/Landing/Integrations.constants.tsx
+  s_d27c2eec868567::t_083dfd75435583 17-28,241-258,537,540,551,564,567,578,593-594,601
+apps/studio/components/interfaces/Integrations/Sentry/OverviewTab.tsx
+  s_d27c2eec868567::t_bfbe8e0af5e330 20,124-136,190
+  s_d27c2eec868567::t_083dfd75435583 1-18,21-30,82-87,192
+  s_d27c2eec868567::t_15e1e2bd668a4c 19
+apps/studio/components/interfaces/Integrations/OneSignal/OverviewTab.test.tsx
+  s_d27c2eec868567::t_083dfd75435583 17-19
+apps/studio/components/interfaces/Integrations/PostHog/OverviewTab.test.tsx
+  s_d27c2eec868567::t_083dfd75435583 17-19
+apps/studio/components/interfaces/Integrations/OneSignal/OverviewTab.tsx
+  s_d27c2eec868567::t_bfbe8e0af5e330 21,139-151,256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "020d3175cf0874a6bd67b3659720d14e8001910e",
+  "prompts": {},
+  "sessions": {
+    "s_d27c2eec868567": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a9c3946c-d720-4366-ac2d-17c2b2519b19",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
