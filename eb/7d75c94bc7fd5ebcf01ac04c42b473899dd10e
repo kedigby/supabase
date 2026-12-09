@@ -1,0 +1,19 @@
+apps/studio/components/interfaces/Integrations/Sentry/OverviewTab.tsx
+  s_d509fdb0569bd8::t_f0ac4cf678f02f 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "eb7d75c94bc7fd5ebcf01ac04c42b473899dd10e",
+  "prompts": {},
+  "sessions": {
+    "s_d509fdb0569bd8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6d63ba5a-3e27-4d38-982f-4fc18a4d7328",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
