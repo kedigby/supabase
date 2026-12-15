@@ -1,0 +1,46 @@
+docker/volumes/functions/_shared/helper.ts
+  s_bc327cf8a711a1::t_1566cdd03fd6f0 27-53
+docker/volumes/functions/leaderboard/index.ts
+  s_bc327cf8a711a1::t_f8522f94a1013f 7,9-10
+  s_bc327cf8a711a1::t_8379a3e6e492b4 61-63
+  s_bc327cf8a711a1::t_d95e5318cc5f2d 64
+  s_bc327cf8a711a1::t_3934b11c91e7f3 3,12,14-16,69
+docker/volumes/functions/gamelift/app.ts
+  s_073413ff6497f2::t_f44205f38407ec 5,10-11,30-31
+docker/volumes/functions/_shared/db-error.ts
+  s_073413ff6497f2::t_399016386d7ae9 50-51,56-62
+docker/volumes/functions/gamelift/index.ts
+  s_073413ff6497f2::t_beaf6e93953f2a 6-8,27,32-33
+docker/volumes/functions/inventory/index.ts
+  s_073413ff6497f2::t_1fbb24e8e2d83f 3,9,11-13,60,65-66
+docker/volumes/functions/profile/index.ts
+  s_073413ff6497f2::t_599a4312852a1f 3,7,9-11,33,38-39
+docker/volumes/functions/tests/_shared/gamelift/fakes.ts
+  s_073413ff6497f2::t_66059a0113655b 104
+docker/volumes/functions/tests/gamelift/app.test.ts
+  s_073413ff6497f2::t_46f7ebb95c32fb 106-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "25a81c41fbcb038823ab8293678d21ab124b67ab",
+  "prompts": {},
+  "sessions": {
+    "s_073413ff6497f2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c469c49e-cb55-4e16-a751-857ba7c97cef",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_bc327cf8a711a1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "279d7a5d-3ff2-4d39-9b62-41243c7060ab",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
