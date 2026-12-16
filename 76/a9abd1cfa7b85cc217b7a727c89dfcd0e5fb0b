@@ -1,0 +1,35 @@
+gamelift/lambda/package.json
+  s_9368991d6c4734::t_e84694e03e8d2d 13,22,24-25
+gamelift/lambda/poll-queue.ts
+  s_9368991d6c4734::t_82ae60643cc7ef 35
+  s_9368991d6c4734::t_800b3bf1fb2d78 29
+  s_c14bfa5955a8d7::t_f06d3132b3a04b 18
+  s_9368991d6c4734::t_ea70357954c654 1-3
+  s_9368991d6c4734::t_f0e793df29ae2c 45
+  s_9368991d6c4734::t_e262d25b297225 14,16
+  s_c14bfa5955a8d7::t_2de820b1c8fce9 4-13,15,17,19-28,30-34,36-44,46-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "76a9abd1cfa7b85cc217b7a727c89dfcd0e5fb0b",
+  "prompts": {},
+  "sessions": {
+    "s_9368991d6c4734": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b6472d7e-5aa5-400d-9020-8a637a8282ba",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_c14bfa5955a8d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "948b2aeb-2865-4bfd-900f-a9a9ab7df55f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
