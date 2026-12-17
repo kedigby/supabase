@@ -1,0 +1,73 @@
+supabase/config.toml
+  s_b0ead2d783895c::t_706d89622e26c2 13
+docker/docker-compose.yml
+  s_9368991d6c4734::t_4ddd66cc341487 267-268
+  s_c14bfa5955a8d7::t_29f8a1cdc7b11e 481-484
+leaderboard/migration.sql
+  s_e78aca5a142251::t_83379f1c423853 229,232,234-241,243,245,251,256,260-265,269,271,277,282,286-291
+  s_76909708451a47::t_db27f65dd40c31 427
+  s_76909708451a47::t_bf5cd8a624e751 77-82
+  s_76909708451a47::t_2ccbf5fadbf4e7 206-208
+  s_76909708451a47::t_90390ec7281a77 451-452
+  s_76909708451a47::t_c9c0578303b763 477-498
+  s_e78aca5a142251::t_ed1fe950f89015 203-204
+  s_e78aca5a142251::t_48b186df0cc04a 228,230-231,233,242,244,246-250,252-255,257-259,266-268,270,272-276,278-281,283-285,292-299
+  s_76909708451a47::t_11001ffe07c2bb 35-38
+  s_76909708451a47::t_9e505dab517530 28-29
+  s_76909708451a47::t_25be7ad2c1ba89 112,114-116,127-129
+  s_e78aca5a142251::t_92e8c754361834 202
+  s_76909708451a47::t_6027425edf0614 151-152
+  s_76909708451a47::t_32f7d20150061d 189-192
+docker/volumes/functions/main/index.ts
+  s_e78aca5a142251::t_bc90dade8e19a9 7-11,16-28
+  s_e78aca5a142251::t_e83ba450db6414 12-15
+  s_e78aca5a142251::t_f518df171934b4 386-388,392-394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6b6f8cc7ff4b552ec114d3e0d4c2ca3bdfc3b4eb",
+  "prompts": {},
+  "sessions": {
+    "s_76909708451a47": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d05560f2-023c-4f06-91bf-e26d9ebdeae2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_9368991d6c4734": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b6472d7e-5aa5-400d-9020-8a637a8282ba",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_b0ead2d783895c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d532016a-0169-421b-8e0f-a54a7c85f31f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_c14bfa5955a8d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "948b2aeb-2865-4bfd-900f-a9a9ab7df55f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_e78aca5a142251": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cdaa4901-49d6-472f-b7d9-9e1f2af49a11",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
