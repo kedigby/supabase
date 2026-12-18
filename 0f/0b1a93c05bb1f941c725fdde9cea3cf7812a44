@@ -1,0 +1,19 @@
+leaderboard/migration.sql
+  s_e78aca5a142251::t_5c7e2b34e04fd4 66,97,179,196,440
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f0b1a93c05bb1f941c725fdde9cea3cf7812a44",
+  "prompts": {},
+  "sessions": {
+    "s_e78aca5a142251": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cdaa4901-49d6-472f-b7d9-9e1f2af49a11",
+        "model": "unknown"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+docker/volumes/functions/_shared/db-error.ts
+  s_62a4589816cd0f::t_954b13462de23e 23
+docker/volumes/functions/_shared/leaderboards/helper.ts
+  s_62a4589816cd0f::t_fbbd180be713d7 325,361,377
+gamelift/lambda/local-test.ts
+  s_62a4589816cd0f::t_77f514e9eda261 15,18,48-49,90,93,139,142,172-173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "83eb21a1a1aacf7f0e00d656f7ec55341b8773cf",
+  "prompts": {},
+  "sessions": {
+    "s_62a4589816cd0f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e7b92e57-92cf-4b9c-ae3e-d63f6fe496df",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
