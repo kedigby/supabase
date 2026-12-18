@@ -1,0 +1,25 @@
+examples/game-backend/supabase/functions/_shared/leaderboards/helper.ts
+  s_62a4589816cd0f::t_420dce243ce15a 325,361,377
+examples/game-backend/supabase/migrations/20261116095401_leaderboard.sql
+  s_62a4589816cd0f::t_58a34918717f8e 28-29,35-38,53,64-69,84,99,101-103,114-116,138-139,166,176-179,183,189-191,193-195,215-286,414,427,438-439,464-485
+examples/game-backend/supabase/functions/_shared/db-error.ts
+  s_62a4589816cd0f::t_5923650fb6e116 23
+examples/game-backend/supabase/functions/_shared/inventory/helper.ts
+  s_62a4589816cd0f::t_58a34918717f8e 241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2bb638cbe6be9486e681e6111ab6c8d57c4351bf",
+  "prompts": {},
+  "sessions": {
+    "s_62a4589816cd0f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e7b92e57-92cf-4b9c-ae3e-d63f6fe496df",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
