@@ -1,0 +1,42 @@
+examples/game-backend/supabase/functions/leaderboard/README.md
+  s_62a4589816cd0f::t_30a238b421e016 1-68
+examples/game-backend/supabase/config.toml
+  s_62a4589816cd0f::t_83dd74e0e56378 1-2,4-42
+  s_62a4589816cd0f::t_7324610e36e392 3
+examples/game-backend/supabase/functions/gamelift/README.md
+  s_62a4589816cd0f::t_30a238b421e016 1-100
+examples/game-backend/supabase/functions/inventory/README.md
+  s_62a4589816cd0f::t_30a238b421e016 1-67
+examples/game-backend/gamelift-flexmatch/supabase-deployment.md
+  s_62a4589816cd0f::t_7480361054e652 15-35
+  s_62a4589816cd0f::t_b1912349c4ae45 36
+examples/game-backend/gamelift-flexmatch/deployment.md
+  s_62a4589816cd0f::t_30a238b421e016 1-237
+examples/game-backend/gamelift-flexmatch/README.md
+  s_62a4589816cd0f::t_30a238b421e016 1-82
+examples/game-backend/README.md
+  s_62a4589816cd0f::t_afb1d90b2cbb78 1-4,11-47,55-195,206-211
+  s_62a4589816cd0f::t_4d5d63ad2c1fce 5-10,48-54,196-205
+examples/game-backend/gamelift-flexmatch/game-server/README.md
+  s_62a4589816cd0f::t_30a238b421e016 1-208
+examples/game-backend/supabase/functions/profile/README.md
+  s_62a4589816cd0f::t_30a238b421e016 1-53
+examples/game-backend/supabase/.env.local.example
+  s_62a4589816cd0f::t_fecff138b023b1 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0d85624943b2ecdfd9d78928dbb5a14e93d36d2e",
+  "prompts": {},
+  "sessions": {
+    "s_62a4589816cd0f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e7b92e57-92cf-4b9c-ae3e-d63f6fe496df",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
