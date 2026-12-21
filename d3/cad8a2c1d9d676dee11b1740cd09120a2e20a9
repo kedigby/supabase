@@ -1,0 +1,137 @@
+docker/volumes/functions/_shared/db-error.ts
+  s_c339d7cfee12c2::t_d132cabaefe8ee 27-28,52-53,57-60,71,73-79
+docker/volumes/functions/_shared/gamelift/gamelift-repository.ts
+  s_c339d7cfee12c2::t_9d8671b1e45885 4,14-28,83,85,92,112,114,121,127,139,141,148
+docker/volumes/functions/_shared/gamelift/handler-service.ts
+  s_c339d7cfee12c2::t_6eaa9073660826 4,7-27,105
+docker/volumes/functions/_shared/gamelift/models.ts
+  s_c339d7cfee12c2::t_7eb1f25309af01 1,4-20,27,51
+docker/volumes/functions/_shared/gamelift/validation.ts
+  s_c339d7cfee12c2::t_dc9032a98c9f26 39-41
+docker/volumes/functions/_shared/http.ts
+  s_c339d7cfee12c2::t_aca9695b3d6d6d 1-209
+docker/volumes/functions/_shared/leaderboards/helper.ts
+  s_c339d7cfee12c2::t_71e5112820f4a8 3,5,103,248-250,309-316,341-343,348,358-365,367,377,381-385,401-408,411,414-420,455-458,488-489,492-493
+docker/volumes/functions/_shared/leaderboards/validation.ts
+  s_c339d7cfee12c2::t_3d95579b49c68c 2,5,13-17,19-20,61-63,65
+docker/volumes/functions/_shared/profile/helper.ts
+  s_c339d7cfee12c2::t_d60d6b46f288a1 5,54
+docker/volumes/functions/_shared/validation-helper.ts
+  s_c339d7cfee12c2::t_794d1d342411c2 14-23
+docker/volumes/functions/gamelift/index.ts
+  s_c339d7cfee12c2::t_90dfa47e7c83ec 6,30
+docker/volumes/functions/inventory/index.ts
+  s_c339d7cfee12c2::t_94735dbd124337 4,69
+docker/volumes/functions/leaderboard/index.ts
+  s_c339d7cfee12c2::t_c44f19ef6f7b1a 4,72
+docker/volumes/functions/profile/index.ts
+  s_c339d7cfee12c2::t_24df9f6e533dc2 4,35
+docker/volumes/functions/tests/_shared/gamelift/fakes.ts
+  s_c339d7cfee12c2::t_3baf920abb873e 2,11,75,80,111-112,116-117,119-120,127,129
+docker/volumes/functions/tests/_shared/gamelift/gamelift-repository.test.ts
+  s_c339d7cfee12c2::t_0e9edfadeca132 6,18,131,133,217-255
+docker/volumes/functions/tests/_shared/gamelift/handler-service.test.ts
+  s_c339d7cfee12c2::t_9d3f550d16c07d 20-33,171,173-179
+docker/volumes/functions/tests/_shared/gamelift/validation.test.ts
+  s_c339d7cfee12c2::t_93b7888102a0f9 59-69
+gamelift/aws-mock/.dockerignore
+  s_c339d7cfee12c2::t_ac8fdaa19d4db8 1-3
+gamelift/aws-mock/Dockerfile
+  s_c339d7cfee12c2::t_52bcd3af578cc4 1-18
+gamelift/aws-mock/README.md
+  s_c339d7cfee12c2::t_ee6c3110529ccf 1-82
+gamelift/aws-mock/docker-compose.yml
+  s_c339d7cfee12c2::t_e81b5aa8379595 1-22
+gamelift/aws-mock/mock-env.sh
+  s_c339d7cfee12c2::t_293c3471873d26 1-24
+gamelift/aws-mock/package.json
+  s_9368991d6c4734::t_319ed13e8f725b 1-28
+gamelift/aws-mock/resources.json
+  s_c339d7cfee12c2::t_01c912ee7681b0 1-54
+gamelift/aws-mock/src/app.ts
+  s_c339d7cfee12c2::t_e7ca9c4ea82d39 1-196
+gamelift/aws-mock/src/config.ts
+  s_c339d7cfee12c2::t_26565cf9e6b4c1 1-113
+gamelift/aws-mock/src/gamelift/engine.ts
+  s_c339d7cfee12c2::t_78a11501907de8 1-314
+gamelift/aws-mock/src/gamelift/events.ts
+  s_c339d7cfee12c2::t_8159a99c27f88e 1-101
+gamelift/aws-mock/src/gamelift/tickets.ts
+  s_c339d7cfee12c2::t_614bc8202267ee 1-93
+gamelift/aws-mock/src/messaging/queue.ts
+  s_c339d7cfee12c2::t_8d5c7410b2acf9 1-209
+gamelift/aws-mock/src/messaging/topic.ts
+  s_c339d7cfee12c2::t_86d868a3c78bfd 1-68
+gamelift/aws-mock/src/protocol.ts
+  s_c339d7cfee12c2::t_1b957165076cdc 1-159
+gamelift/aws-mock/src/request-log.ts
+  s_c339d7cfee12c2::t_cf97fdafbffbfe 1-43
+gamelift/aws-mock/src/server.ts
+  s_c339d7cfee12c2::t_8ce5eb1be302bb 1-33
+gamelift/aws-mock/src/services/gamelift.ts
+  s_c339d7cfee12c2::t_dcc34736894414 1-100
+gamelift/aws-mock/src/services/query.ts
+  s_c339d7cfee12c2::t_f54b94265b99a0 1-58
+gamelift/aws-mock/src/services/sqs.ts
+  s_c339d7cfee12c2::t_798d26dd574723 1-225
+gamelift/aws-mock/src/state.ts
+  s_c339d7cfee12c2::t_9a42424175fbaf 1-57
+gamelift/aws-mock/test/contract.test.ts
+  s_c339d7cfee12c2::t_94915e9ea85ec2 1-323
+gamelift/aws-mock/test/fixes.test.ts
+  s_c339d7cfee12c2::t_12715f1164b0b3 1-128
+gamelift/aws-mock/test/helpers.ts
+  s_c339d7cfee12c2::t_f6ebd56825f810 1-57
+gamelift/aws-mock/tsconfig.json
+  s_c339d7cfee12c2::t_bfd472b46e0f9c 1-19
+gamelift/cloudformation/eventbridge.json
+  s_c339d7cfee12c2::t_5446a5fa63dc1a 5-9,114,118-125
+gamelift/deployment.md
+  s_c339d7cfee12c2::t_3c6540b6d7a15a 55,76-77,303
+gamelift/game-server-wrapper.md
+  s_c339d7cfee12c2::t_f11bad10a489ec 33-34,63,204-205
+gamelift/lambda/lib/data-service.ts
+  s_c339d7cfee12c2::t_9553881e043d32 3,11,14,20-42,106-109,118,120-125,127-148,150
+gamelift/lambda/lib/db-models.ts
+  s_c339d7cfee12c2::t_7d60b0cba12600 8,12-28
+gamelift/lambda/lib/matchmaking-event-processor.ts
+  s_c339d7cfee12c2::t_c7ef5127b12458 17-19
+gamelift/lambda/package.json
+  s_c339d7cfee12c2::t_eaa4a634726d44 16
+gamelift/lambda/poll-queue.ts
+  s_c339d7cfee12c2::t_494f3fbbd9f275 2
+gamelift/lambda/zip.mjs
+  s_c339d7cfee12c2::t_79b55abe899cc3 1-59
+gamelift/migration.sql
+  s_c339d7cfee12c2::t_1c3aa4a87808b1 85-114
+gamelift/supabase-deployment.md
+  s_c339d7cfee12c2::t_a5398ac2cb2460 63-64,66
+inventory/migration.sql
+  s_c339d7cfee12c2::t_16094506be3ca4 82-85,189-192,195-199,276-277,281-282,433-437,532-536,540-549
+leaderboard/migration.sql
+  s_c339d7cfee12c2::t_2a97c2e1d095d5 1-550
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d3cad8a2c1d9d676dee11b1740cd09120a2e20a9",
+  "prompts": {},
+  "sessions": {
+    "s_9368991d6c4734": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b6472d7e-5aa5-400d-9020-8a637a8282ba",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    },
+    "s_c339d7cfee12c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ebfd6f1a-7e3a-4ca5-aa73-6fa59c0db7a6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
