@@ -1,0 +1,51 @@
+examples/game-backend/supabase/functions/leaderboard/README.md
+  s_c339d7cfee12c2::t_863c2e0f273671 38-39,46-47,52-55
+  s_c339d7cfee12c2::t_517a7985917122 51
+examples/game-backend/aws-mock/src/config.ts
+  s_c339d7cfee12c2::t_9ecc7f0b8feda6 95-98,100-102,104-105,108-109,112
+examples/game-backend/aws-mock/src/messaging/queue.ts
+  s_c339d7cfee12c2::t_4168dfb59ba3d2 90-91,107-109
+examples/game-backend/aws-mock/test/fixes.test.ts
+  s_c339d7cfee12c2::t_e1bdad2833431b 6,47
+  s_c339d7cfee12c2::t_d950991c0b3fa5 1-5,7-46,48-128
+examples/game-backend/aws-mock/test/contract.test.ts
+  s_c339d7cfee12c2::t_4168dfb59ba3d2 133
+examples/game-backend/aws-mock/mock-env.sh
+  s_c339d7cfee12c2::t_4168dfb59ba3d2 10-13
+examples/game-backend/aws-mock/src/services/sqs.ts
+  s_c339d7cfee12c2::t_4168dfb59ba3d2 122-123,181-182
+examples/game-backend/aws-mock/src/services/query.ts
+  s_c339d7cfee12c2::t_4168dfb59ba3d2 43-44
+examples/game-backend/aws-mock/src/services/gamelift.ts
+  s_c339d7cfee12c2::t_4168dfb59ba3d2 70-71
+examples/game-backend/supabase/migrations/20261123134420_inventory.sql
+  s_c339d7cfee12c2::t_96d111aa965d43 189-192
+examples/game-backend/gamelift-flexmatch/deployment.md
+  s_c339d7cfee12c2::t_987905b62139a1 13,34-35
+examples/game-backend/gamelift-flexmatch/cloudformation/eventbridge.json
+  s_c339d7cfee12c2::t_987905b62139a1 5-9,114,118-125
+examples/game-backend/gamelift-flexmatch/lambda/lib/matchmaking-event-processor.ts
+  s_c339d7cfee12c2::t_987905b62139a1 17-19
+examples/game-backend/supabase/functions/_shared/leaderboards/helper.ts
+  s_c339d7cfee12c2::t_cbdf73df118078 309-316,359-361,364,382-383,417
+examples/game-backend/supabase/functions/leaderboard/tests/submit-score.test.ts
+  s_c339d7cfee12c2::t_cbdf73df118078 10,85,98-99,120-157
+examples/game-backend/gamelift-flexmatch/README.md
+  s_c339d7cfee12c2::t_987905b62139a1 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1ee8db8bf538d5bc3b2db811babf4e878409c3aa",
+  "prompts": {},
+  "sessions": {
+    "s_c339d7cfee12c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ebfd6f1a-7e3a-4ca5-aa73-6fa59c0db7a6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
