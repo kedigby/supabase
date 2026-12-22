@@ -1,0 +1,45 @@
+examples/game-backend/README.md
+  s_c339d7cfee12c2::t_cf01c20cceb74a 131-138,212
+examples/game-backend/aws-mock/test/contract.test.ts
+  s_c339d7cfee12c2::t_987b1bedae12af 161-181
+  s_c339d7cfee12c2::t_84a87ba80e70da 332-351
+examples/game-backend/supabase/functions/profile/README.md
+  s_c339d7cfee12c2::t_95f968a04a4395 20-21,27
+examples/game-backend/aws-mock/src/services/sqs.ts
+  s_c339d7cfee12c2::t_264a09dd0db2dc 39,46,82
+examples/game-backend/aws-mock/test/fixes.test.ts
+  s_c339d7cfee12c2::t_fc1ed6536695c8 98-116
+examples/game-backend/gamelift-flexmatch/lambda/poll-queue.ts
+  s_c339d7cfee12c2::t_f4a7787964b1f3 18-19,62-72,74-75,77-84,86-89,91-111,113-114,116-128,132-152,154-156,158-159
+examples/game-backend/aws-mock/src/messaging/queue.ts
+  s_c339d7cfee12c2::t_264a09dd0db2dc 4,56-57,64,68,142-146,148-156
+examples/game-backend/supabase/.env.local.example
+  s_c339d7cfee12c2::t_cf01c20cceb74a 1
+examples/game-backend/aws-mock/README.md
+  s_c339d7cfee12c2::t_cf01c20cceb74a 15,17,20-23,29-30,34-36
+examples/game-backend/supabase/functions/profile/tests/list-profile.test.ts
+  s_c339d7cfee12c2::t_176a8f65f7b556 99
+  s_c339d7cfee12c2::t_b0f4376bafca0a 1-98,100-101
+examples/game-backend/supabase/functions/_shared/profile/helper.ts
+  s_c339d7cfee12c2::t_b0f4376bafca0a 10-11,15,17-31,34
+examples/game-backend/aws-mock/src/gamelift/engine.ts
+  s_c339d7cfee12c2::t_c5478a573036b6 87-88
+examples/game-backend/aws-mock/docker-compose.yml
+  s_c339d7cfee12c2::t_cf01c20cceb74a 7-8,18-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3156eb9f6dbdb14493b46adc3f0665a5d38af451",
+  "prompts": {},
+  "sessions": {
+    "s_c339d7cfee12c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ebfd6f1a-7e3a-4ca5-aa73-6fa59c0db7a6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
