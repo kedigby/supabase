@@ -1,0 +1,23 @@
+examples/game-backend/aws-mock/README.md
+  s_c339d7cfee12c2::t_ce92b2b23491be 20-23,29-34
+examples/game-backend/aws-mock/docker-compose.linux.yml
+  s_c339d7cfee12c2::t_ce92b2b23491be 9-10
+examples/game-backend/README.md
+  s_c339d7cfee12c2::t_749477bbd73f0d 140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9444a5dd0d513da0bf83b9e491f12d7115f9437f",
+  "prompts": {},
+  "sessions": {
+    "s_c339d7cfee12c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ebfd6f1a-7e3a-4ca5-aa73-6fa59c0db7a6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
