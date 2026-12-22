@@ -1,0 +1,27 @@
+examples/game-backend/supabase/.env.local.example
+  s_c339d7cfee12c2::t_c02797ea3dfaa1 1
+examples/game-backend/README.md
+  s_c339d7cfee12c2::t_ecfb45f3cb6063 131,134-137,140
+examples/game-backend/aws-mock/README.md
+  s_c339d7cfee12c2::t_d4a9e270cbb0b7 15,17,20-38,46,51-52
+examples/game-backend/aws-mock/docker-compose.linux.yml
+  s_c339d7cfee12c2::t_68fe1f15871ce8 1-15
+examples/game-backend/aws-mock/docker-compose.yml
+  s_c339d7cfee12c2::t_8f1f5eb3a8c351 7-9,19-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "76c30ced6b7eb9adad5237c64075e19cab7a787c",
+  "prompts": {},
+  "sessions": {
+    "s_c339d7cfee12c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ebfd6f1a-7e3a-4ca5-aa73-6fa59c0db7a6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Keith Digby <keith.digby@codewizards.co.uk>"
+    }
+  }
+}
